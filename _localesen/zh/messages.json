@@ -1,0 +1,132 @@
+{
+  "extName": {
+    "message": "长对话全量加载与 Markdown 导出 - 适用于 Gemini"
+  },
+  "extDescription": {
+    "message": "一键自动向上加载 Gemini 完整历史对话方便 Ctrl+F 搜索，支持本地导出整段对话为 Markdown，纯本地运行无数据上传。"
+  },
+  "extShortTitle": {
+    "message": "Gemini 长对话加载与导出"
+  },
+  "popupTitle": {
+    "message": "加载与导出设置"
+  },
+  "labelDelayMs": {
+    "message": "每次滚动等待时间（毫秒）"
+  },
+  "hintDelayMs": {
+    "message": "网络较慢时建议调大至 1500～2500 ms"
+  },
+  "labelMaxStable": {
+    "message": "连续无新增判顶次数"
+  },
+  "hintMaxStable": {
+    "message": "防止长对话加载卡顿时过早判定到顶"
+  },
+  "labelIncludeThoughts": {
+    "message": "导出 Markdown 时包含思考过程（如有）"
+  },
+  "btnSave": {
+    "message": "保存设置"
+  },
+  "btnToggleLoad": {
+    "message": "⬆ 开始 / 停止加载全部对话"
+  },
+  "btnExportMd": {
+    "message": "⬇ 导出当前对话为 Markdown"
+  },
+  "linkFeedback": {
+    "message": "功能失效或有建议？点此前往反馈"
+  },
+  "statusSaved": {
+    "message": "已保存（等待 $DELAY$ms / 判顶 $STABLE$ 次）",
+    "placeholders": {
+      "delay": { "content": "\$1" },
+      "stable": { "content": "\$2" }
+    }
+  },
+  "statusNoTab": {
+    "message": "未检测到活动标签页"
+  },
+  "statusWrongPage": {
+    "message": "请先打开并切换到 gemini.google.com 对话页"
+  },
+  "btnLoadAll": {
+    "message": "⬆ 加载全部"
+  },
+  "btnExportShort": {
+    "message": "⬇ 导出 MD"
+  },
+  "btnNoChat": {
+    "message": "⚠ 未检测到对话区"
+  },
+  "btnStopCount": {
+    "message": "⏹ 停止 ($COUNT$ 轮)",
+    "placeholders": {
+      "count": { "content": "\$1" }
+    }
+  },
+  "btnCheckTop": {
+    "message": "⏹ 判顶 $CURRENT$/$MAX$ ($COUNT$ 轮)",
+    "placeholders": {
+      "current": { "content": "\$1" },
+      "max": { "content": "\$2" },
+      "count": { "content": "\$3" }
+    }
+  },
+  "btnLoadedAll": {
+    "message": "✅ 已加载全部 ($COUNT$ 轮)",
+    "placeholders": {
+      "count": { "content": "\$1" }
+    }
+  },
+  "btnNoContent": {
+    "message": "⚠ 无对话内容"
+  },
+  "btnExportedCount": {
+    "message": "✅ 已导出 ($COUNT$ 轮)",
+    "placeholders": {
+      "count": { "content": "\$1" }
+    }
+  },
+  "msgStopped": {
+    "message": "已手动停止加载"
+  },
+  "msgNoChatArea": {
+    "message": "当前页面未检测到对话内容区"
+  },
+  "msgStartLoad": {
+    "message": "开始加载（当前已加载 $COUNT$ 轮）",
+    "placeholders": {
+      "count": { "content": "\$1" }
+    }
+  },
+  "msgNoExportContent": {
+    "message": "未检测到可导出的对话内容"
+  },
+  "msgExportSuccess": {
+    "message": "已导出 $COUNT$ 轮对话：$FILE$",
+    "placeholders": {
+      "count": { "content": "\$1" },
+      "file": { "content": "\$2" }
+    }
+  },
+  "mdDefaultTitle": {
+    "message": "Gemini对话"
+  },
+  "mdExportTime": {
+    "message": "导出时间"
+  },
+  "mdChatLink": {
+    "message": "对话链接"
+  },
+  "mdRoundUser": {
+    "message": "第 $ROUND$ 轮 · 用户",
+    "placeholders": {
+      "round": { "content": "\$1" }
+    }
+  },
+  "mdThoughtsSummary": {
+    "message": "思考过程"
+  }
+}

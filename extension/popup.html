@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title data-i18n="popupTitle">Settings</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 300px;
+      padding: 14px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+      font-size: 13px;
+      color: #202124;
+      background: #ffffff;
+    }
+    h1 {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: #1a73e8;
+    }
+    .field { margin-bottom: 10px; }
+    .field label {
+      display: block;
+      margin-bottom: 4px;
+      font-weight: 500;
+      color: #3c4043;
+    }
+    .field input[type="number"] {
+      width: 100%;
+      padding: 6px 8px;
+      border: 1px solid #dadce0;
+      border-radius: 6px;
+      font-size: 13px;
+      outline: none;
+    }
+    .field input[type="number"]:focus { border-color: #1a73e8; }
+    .hint {
+      font-size: 11px;
+      color: #5f6368;
+      margin-top: 3px;
+    }
+    .checkbox-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin: 10px 0 12px;
+      cursor: pointer;
+      user-select: none;
+    }
+    button {
+      width: 100%;
+      padding: 8px 10px;
+      border: none;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: opacity 0.15s;
+    }
+    button:hover { opacity: 0.9; }
+    .btn-primary { background: #1a73e8; color: #fff; }
+    .btn-secondary { background: #e8f0fe; color: #1967d2; margin-top: 8px; }
+    .btn-export { background: #188038; color: #fff; margin-top: 8px; }
+    .divider {
+      height: 1px;
+      background: #e8eaed;
+      margin: 12px 0;
+    }
+    #status {
+      margin-top: 8px;
+      min-height: 16px;
+      font-size: 12px;
+      color: #188038;
+      text-align: center;
+      word-break: break-word;
+    }
+    #status.error { color: #d93025; }
+    .footer {
+      margin-top: 10px;
+      text-align: center;
+    }
+    .footer a {
+      font-size: 11px;
+      color: #5f6368;
+      text-decoration: none;
+    }
+    .footer a:hover {
+      color: #1a73e8;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <h1 data-i18n="popupTitle">Settings</h1>
+
+  <div class="field">
+    <label for="delayMs" data-i18n="labelDelayMs">Scroll interval (ms)</label>
+    <input type="number" id="delayMs" min="300" max="10000" step="100" value="1000">
+    <div class="hint" data-i18n="hintDelayMs"></div>
+  </div>
+
+  <div class="field">
+    <label for="maxStable" data-i18n="labelMaxStable">Top-detection retries</label>
+    <input type="number" id="maxStable" min="2" max="20" step="1" value="6">
+    <div class="hint" data-i18n="hintMaxStable"></div>
+  </div>
+
+  <label class="checkbox-row">
+    <input type="checkbox" id="includeThoughts">
+    <span data-i18n="labelIncludeThoughts"></span>
+  </label>
+
+  <button id="saveBtn" class="btn-primary" data-i18n="btnSave">Save</button>
+
+  <div class="divider"></div>
+
+  <button id="loadBtn" class="btn-secondary" data-i18n="btnToggleLoad"></button>
+  <button id="exportBtn" class="btn-export" data-i18n="btnExportMd"></button>
+
+  <div id="status"></div>
+
+  <div class="footer">
+    <a id="feedbackLink" href="https://github.com/HD32D/gemini-chat-loader-exporter/issues" target="_blank" rel="noopener noreferrer" data-i18n="linkFeedback"></a>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
