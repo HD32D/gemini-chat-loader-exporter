@@ -1,0 +1,132 @@
+{
+  "extName": {
+    "message": "Full Chat Loader & Markdown Exporter for Gemini"
+  },
+  "extDescription": {
+    "message": "Auto-scroll to load full Gemini chat history for Ctrl+F search and export complete conversations to Markdown locally."
+  },
+  "extShortTitle": {
+    "message": "Chat Loader & Exporter for Gemini"
+  },
+  "popupTitle": {
+    "message": "Loader & Exporter Settings"
+  },
+  "labelDelayMs": {
+    "message": "Scroll interval (ms)"
+  },
+  "hintDelayMs": {
+    "message": "Increase to 1500-2500 ms on slower connections"
+  },
+  "labelMaxStable": {
+    "message": "Top-detection retries"
+  },
+  "hintMaxStable": {
+    "message": "Prevents stopping early during slow lazy-loading"
+  },
+  "labelIncludeThoughts": {
+    "message": "Include model thoughts in Markdown (if available)"
+  },
+  "btnSave": {
+    "message": "Save Settings"
+  },
+  "btnToggleLoad": {
+    "message": "⬆ Start / Stop Loading Full Chat"
+  },
+  "btnExportMd": {
+    "message": "⬇ Export Current Chat to Markdown"
+  },
+  "linkFeedback": {
+    "message": "Not working? Report an issue on GitHub"
+  },
+  "statusSaved": {
+    "message": "Saved ($DELAY$ms / $STABLE$ checks)",
+    "placeholders": {
+      "delay": { "content": "$1" },
+      "stable": { "content": "$2" }
+    }
+  },
+  "statusNoTab": {
+    "message": "No active tab detected"
+  },
+  "statusWrongPage": {
+    "message": "Please switch to an open gemini.google.com chat tab"
+  },
+  "btnLoadAll": {
+    "message": "⬆ Load All"
+  },
+  "btnExportShort": {
+    "message": "⬇ Export MD"
+  },
+  "btnNoChat": {
+    "message": "⚠ No chat detected"
+  },
+  "btnStopCount": {
+    "message": "⏹ Stop ($COUNT$ turns)",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "btnCheckTop": {
+    "message": "⏹ Checking top $CURRENT$/$MAX$ ($COUNT$)",
+    "placeholders": {
+      "current": { "content": "$1" },
+      "max": { "content": "$2" },
+      "count": { "content": "$3" }
+    }
+  },
+  "btnLoadedAll": {
+    "message": "✅ All Loaded ($COUNT$)",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "btnNoContent": {
+    "message": "⚠ No content"
+  },
+  "btnExportedCount": {
+    "message": "✅ Exported ($COUNT$)",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "msgStopped": {
+    "message": "Loading stopped"
+  },
+  "msgNoChatArea": {
+    "message": "No chat container found on this page"
+  },
+  "msgStartLoad": {
+    "message": "Loading started ($COUNT$ turns currently loaded)",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "msgNoExportContent": {
+    "message": "No conversation content found to export"
+  },
+  "msgExportSuccess": {
+    "message": "Exported $COUNT$ turns: $FILE$",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "file": { "content": "$2" }
+    }
+  },
+  "mdDefaultTitle": {
+    "message": "Gemini_Chat"
+  },
+  "mdExportTime": {
+    "message": "Exported at"
+  },
+  "mdChatLink": {
+    "message": "Source URL"
+  },
+  "mdRoundUser": {
+    "message": "Turn $ROUND$ · User",
+    "placeholders": {
+      "round": { "content": "$1" }
+    }
+  },
+  "mdThoughtsSummary": {
+    "message": "Thinking Process"
+  }
+}
