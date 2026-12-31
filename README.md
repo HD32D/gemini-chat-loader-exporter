@@ -10,7 +10,7 @@ Auto-scroll to load full Gemini chat history for `Ctrl+F` search, and export com
 - **100% Local & Private / 纯本地运行**：零追踪、零服务器上传，所有数据仅在浏览器本地处理。
 
 ## Installation / 安装方式
-- **Userscript (Tampermonkey / Violentmonkey)**: Install from Greasy Fork（上传后补上你的 Greasy Fork 链接）
+- **Userscript (Tampermonkey / Violentmonkey)**: Install from GreasyFork (https://greasyfork.org/zh-CN/scripts/613971-full-chat-loader-markdown-exporter-for-gemini)
 - **Chrome / Edge Extension**: Download the `.zip` from Releases, unzip it, open `chrome://extensions/` or `edge://extensions/`, enable Developer Mode, and click **Load unpacked**.
 
 ## Privacy / 隐私说明
