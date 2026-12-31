@@ -15,3 +15,4 @@ This extension contains no analytics, telemetry, ads, or external API calls.
 
 ## Contact
 If you have questions regarding this privacy policy, please open an issue on our GitHub repository
+https://github.com/HD32D/gemini-chat-loader-exporter/issues
